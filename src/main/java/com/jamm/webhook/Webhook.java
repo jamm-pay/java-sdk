@@ -41,8 +41,8 @@ import java.security.NoSuchAlgorithmException;
  *
  * // Prefer verifyAndParse / verifyAndParseEvent below — they verify over the exact
  * // received bytes. If you verify manually, do it over the raw content bytes from the
- * // request body, not a re-serialized copy (re-serialization un-escapes &, <, > and
- * // breaks the signature).
+ * // request body, not a re-serialized copy (re-serialization can change escapes such as
+ * // \\u0026 and break the signature).
  *
  * // Parse the webhook message
  * Object content = Webhook.parse(jsonBody);
@@ -141,11 +141,12 @@ public final class Webhook {
      * verification is not broken by JSON re-serialization.
      *
      * <p>The Jamm backend computes the HMAC over the raw {@code content} bytes it transmits.
-     * Those bytes are produced by Go's JSON encoder, which escapes {@code &}, {@code <} and
-     * {@code >} as {@code &amp;}, {@code &lt;}, {@code &gt;}. Re-serializing the parsed
-     * {@code content} (parsing it and serializing again) un-escapes those characters, so the
-     * recomputed digest no longer matches. This method avoids that by slicing the raw
-     * {@code content} substring out of {@code rawBody} verbatim for verification.
+     * On API version 2026-08-26 they escape {@code &}, {@code <} and {@code >} as
+     * {@code \\u0026}, {@code \\u003c}, {@code \\u003e}; later versions may send them unescaped.
+     * Re-serializing the parsed {@code content} (parsing it and serializing again) need not
+     * reproduce those bytes, so the recomputed digest may not match. This method avoids that
+     * by slicing the raw {@code content} substring out of {@code rawBody} verbatim for
+     * verification.
      *
      * @param rawBody      the raw, unmodified webhook request body
      * @param clientSecret the merchant client secret used for HMAC verification
