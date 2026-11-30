@@ -584,11 +584,7 @@ private static final long serialVersionUID = 0L;
   private boolean operating_ = false;
   /**
    * <pre>
-   * True when bank is operating, false when its not.
-   * Core UI is expected to navigate user to out-of-service page when this flag is set to false.
-   *
-   * See Figma for more information:
-   * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=304-11253&amp;t=oyEUrdVtFOMV9xut-4
+   * True when bank is operating, false when it's not.
    * </pre>
    *
    * <code>bool operating = 99 [json_name = "operating"];</code>
@@ -3123,11 +3119,7 @@ private static final long serialVersionUID = 0L;
     private boolean operating_ ;
     /**
      * <pre>
-     * True when bank is operating, false when its not.
-     * Core UI is expected to navigate user to out-of-service page when this flag is set to false.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=304-11253&amp;t=oyEUrdVtFOMV9xut-4
+     * True when bank is operating, false when it's not.
      * </pre>
      *
      * <code>bool operating = 99 [json_name = "operating"];</code>
@@ -3139,11 +3131,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * True when bank is operating, false when its not.
-     * Core UI is expected to navigate user to out-of-service page when this flag is set to false.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=304-11253&amp;t=oyEUrdVtFOMV9xut-4
+     * True when bank is operating, false when it's not.
      * </pre>
      *
      * <code>bool operating = 99 [json_name = "operating"];</code>
@@ -3159,11 +3147,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * True when bank is operating, false when its not.
-     * Core UI is expected to navigate user to out-of-service page when this flag is set to false.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=304-11253&amp;t=oyEUrdVtFOMV9xut-4
+     * True when bank is operating, false when it's not.
      * </pre>
      *
      * <code>bool operating = 99 [json_name = "operating"];</code>

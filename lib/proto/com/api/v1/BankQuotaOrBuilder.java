@@ -13,7 +13,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single transaction, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_charge_with_kyc = 1 [json_name = "offlinePurchaseLimitPerChargeWithKyc"];</code>
@@ -24,7 +23,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single transaction, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_charge_without_kyc = 2 [json_name = "offlinePurchaseLimitPerChargeWithoutKyc"];</code>
@@ -35,7 +33,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_day_with_kyc = 10 [json_name = "offlinePurchaseLimitPerDayWithKyc"];</code>
@@ -46,7 +43,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_day_without_kyc = 11 [json_name = "offlinePurchaseLimitPerDayWithoutKyc"];</code>
@@ -57,7 +53,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a subscription transaction, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_charge_with_kyc = 20 [json_name = "subscriptionPurchaseLimitPerChargeWithKyc"];</code>
@@ -68,7 +63,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a subscription transaction, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_charge_without_kyc = 21 [json_name = "subscriptionPurchaseLimitPerChargeWithoutKyc"];</code>
@@ -79,7 +73,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_day_with_kyc = 30 [json_name = "subscriptionPurchaseLimitPerDayWithKyc"];</code>
@@ -90,7 +83,6 @@ public interface BankQuotaOrBuilder extends
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_day_without_kyc = 31 [json_name = "subscriptionPurchaseLimitPerDayWithoutKyc"];</code>

@@ -207,9 +207,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Contains URL to the terms of service of the bank.
-   *
-   * See Figma for more information:
-   * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
    * </pre>
    *
    * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -231,9 +228,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Contains URL to the terms of service of the bank.
-   *
-   * See Figma for more information:
-   * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
    * </pre>
    *
    * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -920,9 +914,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Contains URL to the terms of service of the bank.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
      * </pre>
      *
      * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -943,9 +934,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Contains URL to the terms of service of the bank.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
      * </pre>
      *
      * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -967,9 +955,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Contains URL to the terms of service of the bank.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
      * </pre>
      *
      * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -987,9 +972,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Contains URL to the terms of service of the bank.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
      * </pre>
      *
      * <code>string terms_url = 10 [json_name = "termsUrl"];</code>
@@ -1004,9 +986,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Contains URL to the terms of service of the bank.
-     *
-     * See Figma for more information:
-     * https://www.figma.com/design/7cabcqjzvKl9IwzvJCuQEW/Jamm-%CE%B2-UI-design?node-id=174-10898&amp;t=oyEUrdVtFOMV9xut-4
      * </pre>
      *
      * <code>string terms_url = 10 [json_name = "termsUrl"];</code>

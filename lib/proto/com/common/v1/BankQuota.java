@@ -10,9 +10,6 @@ package com.common.v1;
  * BankQuota represents quota of a bank.
  * This message originates from business contract between Jamm and Banks, and it does not contain
  * any customer context (e.g. how much amount can customer pay when they already made purchase within a day)
- *
- * See Google Spreadsheet for more information:
- * https://docs.google.com/spreadsheets/d/1sxklqXzTGt-E7FgXB801d12Az8pbpZgs/edit?gid=1684227518#gid=1684227518
  * </pre>
  *
  * Protobuf type {@code common.v1.BankQuota}
@@ -62,7 +59,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single transaction, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_charge_with_kyc = 1 [json_name = "offlinePurchaseLimitPerChargeWithKyc"];</code>
@@ -78,7 +74,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single transaction, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_charge_without_kyc = 2 [json_name = "offlinePurchaseLimitPerChargeWithoutKyc"];</code>
@@ -94,7 +89,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_day_with_kyc = 10 [json_name = "offlinePurchaseLimitPerDayWithKyc"];</code>
@@ -110,7 +104,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
    * </pre>
    *
    * <code>int32 offline_purchase_limit_per_day_without_kyc = 11 [json_name = "offlinePurchaseLimitPerDayWithoutKyc"];</code>
@@ -126,7 +119,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a subscription transaction, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_charge_with_kyc = 20 [json_name = "subscriptionPurchaseLimitPerChargeWithKyc"];</code>
@@ -142,7 +134,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a subscription transaction, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_charge_without_kyc = 21 [json_name = "subscriptionPurchaseLimitPerChargeWithoutKyc"];</code>
@@ -158,7 +149,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_day_with_kyc = 30 [json_name = "subscriptionPurchaseLimitPerDayWithKyc"];</code>
@@ -174,7 +164,6 @@ private static final long serialVersionUID = 0L;
   /**
    * <pre>
    * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has not completed KYC.
-   * Corresponds to Bankpay PaymentType=03 (継続課金)
    * </pre>
    *
    * <code>int32 subscription_purchase_limit_per_day_without_kyc = 31 [json_name = "subscriptionPurchaseLimitPerDayWithoutKyc"];</code>
@@ -424,9 +413,6 @@ private static final long serialVersionUID = 0L;
    * BankQuota represents quota of a bank.
    * This message originates from business contract between Jamm and Banks, and it does not contain
    * any customer context (e.g. how much amount can customer pay when they already made purchase within a day)
-   *
-   * See Google Spreadsheet for more information:
-   * https://docs.google.com/spreadsheets/d/1sxklqXzTGt-E7FgXB801d12Az8pbpZgs/edit?gid=1684227518#gid=1684227518
    * </pre>
    *
    * Protobuf type {@code common.v1.BankQuota}
@@ -652,7 +638,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_with_kyc = 1 [json_name = "offlinePurchaseLimitPerChargeWithKyc"];</code>
@@ -665,7 +650,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_with_kyc = 1 [json_name = "offlinePurchaseLimitPerChargeWithKyc"];</code>
@@ -682,7 +666,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_with_kyc = 1 [json_name = "offlinePurchaseLimitPerChargeWithKyc"];</code>
@@ -699,7 +682,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_without_kyc = 2 [json_name = "offlinePurchaseLimitPerChargeWithoutKyc"];</code>
@@ -712,7 +694,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_without_kyc = 2 [json_name = "offlinePurchaseLimitPerChargeWithoutKyc"];</code>
@@ -729,7 +710,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_charge_without_kyc = 2 [json_name = "offlinePurchaseLimitPerChargeWithoutKyc"];</code>
@@ -746,7 +726,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_with_kyc = 10 [json_name = "offlinePurchaseLimitPerDayWithKyc"];</code>
@@ -759,7 +738,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_with_kyc = 10 [json_name = "offlinePurchaseLimitPerDayWithKyc"];</code>
@@ -776,7 +754,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_with_kyc = 10 [json_name = "offlinePurchaseLimitPerDayWithKyc"];</code>
@@ -793,7 +770,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_without_kyc = 11 [json_name = "offlinePurchaseLimitPerDayWithoutKyc"];</code>
@@ -806,7 +782,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_without_kyc = 11 [json_name = "offlinePurchaseLimitPerDayWithoutKyc"];</code>
@@ -823,7 +798,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=02 (非対面都度決済)
      * </pre>
      *
      * <code>int32 offline_purchase_limit_per_day_without_kyc = 11 [json_name = "offlinePurchaseLimitPerDayWithoutKyc"];</code>
@@ -840,7 +814,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_with_kyc = 20 [json_name = "subscriptionPurchaseLimitPerChargeWithKyc"];</code>
@@ -853,7 +826,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_with_kyc = 20 [json_name = "subscriptionPurchaseLimitPerChargeWithKyc"];</code>
@@ -870,7 +842,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_with_kyc = 20 [json_name = "subscriptionPurchaseLimitPerChargeWithKyc"];</code>
@@ -887,7 +858,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_without_kyc = 21 [json_name = "subscriptionPurchaseLimitPerChargeWithoutKyc"];</code>
@@ -900,7 +870,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_without_kyc = 21 [json_name = "subscriptionPurchaseLimitPerChargeWithoutKyc"];</code>
@@ -917,7 +886,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a subscription transaction, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_charge_without_kyc = 21 [json_name = "subscriptionPurchaseLimitPerChargeWithoutKyc"];</code>
@@ -934,7 +902,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_with_kyc = 30 [json_name = "subscriptionPurchaseLimitPerDayWithKyc"];</code>
@@ -947,7 +914,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_with_kyc = 30 [json_name = "subscriptionPurchaseLimitPerDayWithKyc"];</code>
@@ -964,7 +930,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_with_kyc = 30 [json_name = "subscriptionPurchaseLimitPerDayWithKyc"];</code>
@@ -981,7 +946,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_without_kyc = 31 [json_name = "subscriptionPurchaseLimitPerDayWithoutKyc"];</code>
@@ -994,7 +958,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_without_kyc = 31 [json_name = "subscriptionPurchaseLimitPerDayWithoutKyc"];</code>
@@ -1011,7 +974,6 @@ private static final long serialVersionUID = 0L;
     /**
      * <pre>
      * Maximum amount of money that can be transferred in a single day in subscription transactions, when customer has not completed KYC.
-     * Corresponds to Bankpay PaymentType=03 (継続課金)
      * </pre>
      *
      * <code>int32 subscription_purchase_limit_per_day_without_kyc = 31 [json_name = "subscriptionPurchaseLimitPerDayWithoutKyc"];</code>
