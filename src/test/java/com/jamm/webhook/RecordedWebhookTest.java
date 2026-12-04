@@ -62,6 +62,22 @@ class RecordedWebhookTest {
         }
     }
 
+    /** Each pinned record is its head twin re-encoded (snake_case keys, numeric enums), so both must decode alike. */
+    @Nested
+    @DisplayName("pinned versions decode like head")
+    class PinnedVersions {
+
+        @ParameterizedTest(name = "{0}/{1}")
+        @MethodSource("com.jamm.webhook.RecordedWebhookTest#pinnedRecords")
+        void decodeLikeHead(String version, String name) throws Exception {
+            WebhookEvent head = Webhook.parseEvent(read(name));
+            WebhookEvent pinned = Webhook.parseEvent(readPath(webhooksDir().resolve(version).resolve(name)));
+
+            assertEquals(head.getEventType(), pinned.getEventType(), version + "/" + name);
+            assertEquals(head.getContent(), pinned.getContent(), version + "/" + name);
+        }
+    }
+
     @Nested
     @DisplayName("api_source decodes to the right value")
     class ApiSource {
@@ -233,6 +249,20 @@ class RecordedWebhookTest {
             out.add(org.junit.jupiter.params.provider.Arguments.of(
                     p.getFileName().toString(), readPath(p)));
         }
+        return out.stream();
+    }
+
+    static Stream<org.junit.jupiter.params.provider.Arguments> pinnedRecords() throws IOException {
+        JsonObject manifest = JsonParser.parseString(readPath(webhooksDir().resolve("manifest.json")))
+                .getAsJsonObject();
+        List<org.junit.jupiter.params.provider.Arguments> out = new ArrayList<>();
+        for (JsonElement version : manifest.getAsJsonArray("versions")) {
+            for (JsonElement fixture : manifest.getAsJsonArray("fixtures")) {
+                out.add(org.junit.jupiter.params.provider.Arguments.of(
+                        version.getAsString(), fixture.getAsJsonObject().get("file").getAsString()));
+            }
+        }
+        assertFalse(out.isEmpty(), "the manifest lists no pinned records");
         return out.stream();
     }
 

@@ -112,6 +112,7 @@ public final class Webhook {
             case EVENT_TYPE_CHARGE_UPDATED:
             case EVENT_TYPE_CHARGE_SUCCESS:
             case EVENT_TYPE_CHARGE_FAIL:
+            case EVENT_TYPE_CHARGE_EXPIRED:
                 content = mergeContent(contentJson, ChargeMessage.newBuilder());
                 break;
 

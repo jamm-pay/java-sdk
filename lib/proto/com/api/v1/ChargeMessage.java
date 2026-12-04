@@ -105,6 +105,10 @@ private static final long serialVersionUID = 0L;
      * <code>STATUS_REFUNDED = 6;</code>
      */
     STATUS_REFUNDED(6),
+    /**
+     * <code>STATUS_EXPIRED = 8;</code>
+     */
+    STATUS_EXPIRED(8),
     UNRECOGNIZED(-1),
     ;
 
@@ -145,6 +149,10 @@ private static final long serialVersionUID = 0L;
      * <code>STATUS_REFUNDED = 6;</code>
      */
     public static final int STATUS_REFUNDED_VALUE = 6;
+    /**
+     * <code>STATUS_EXPIRED = 8;</code>
+     */
+    public static final int STATUS_EXPIRED_VALUE = 8;
 
 
     public final int getNumber() {
@@ -178,6 +186,7 @@ private static final long serialVersionUID = 0L;
         case 4: return STATUS_BLOCKING;
         case 5: return STATUS_CANCELLED;
         case 6: return STATUS_REFUNDED;
+        case 8: return STATUS_EXPIRED;
         default: return null;
       }
     }

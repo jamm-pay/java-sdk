@@ -123,7 +123,7 @@ public final class MerchantWebhooksProto extends com.google.protobuf.GeneratedFi
       ".EventTypeB\000R\teventType\0220\n\007content\030\005 \001(\013" +
       "2\024.google.protobuf.AnyB\000R\007content\022<\n\ncre" +
       "ated_at\030\347\007 \001(\0132\032.google.protobuf.Timesta" +
-      "mpB\000R\tcreatedAt\"\200\013\n\rChargeMessage\022\020\n\002id\030" +
+      "mpB\000R\tcreatedAt\"\224\013\n\rChargeMessage\022\020\n\002id\030" +
       "\001 \001(\tB\000R\002id\022\034\n\010customer\030\002 \001(\tB\000R\010custome" +
       "r\0226\n\006status\030\003 \001(\0162\034.api.v1.ChargeMessage" +
       ".StatusB\000R\006status\022\"\n\013description\030\004 \001(\tB\000" +
@@ -147,62 +147,63 @@ public final class MerchantWebhooksProto extends com.google.protobuf.GeneratedFi
       "rce\210\001\001\022?\n\010metadata\030\030 \003(\0132#.api.v1.Charge" +
       "Message.MetadataEntryR\010metadata\032;\n\rMetad" +
       "ataEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005value\030\002 \001(" +
-      "\tR\005value:\0028\001\"\241\001\n\006Status\022\026\n\022STATUS_UNSPEC" +
+      "\tR\005value:\0028\001\"\265\001\n\006Status\022\026\n\022STATUS_UNSPEC" +
       "IFIED\020\000\022\022\n\016STATUS_SUCCESS\020\001\022\022\n\016STATUS_FA" +
       "ILURE\020\002\022\027\n\023STATUS_WAITING_EKYC\020\003\022\023\n\017STAT" +
       "US_BLOCKING\020\004\022\024\n\020STATUS_CANCELLED\020\005\022\023\n\017S" +
-      "TATUS_REFUNDED\020\006\"\205\001\n\tApiSource\022\032\n\026API_SO" +
-      "URCE_UNSPECIFIED\020\000\022\037\n\033API_SOURCE_OFF_SES" +
-      "SION_SYNC\020\001\022 \n\034API_SOURCE_OFF_SESSION_AS" +
-      "YNC\020\002\022\031\n\025API_SOURCE_ON_SESSION\020\003B\022\n\020_amo" +
-      "unt_refundedB\017\n\r_processed_atB\013\n\t_jamm_f" +
-      "eeB \n\036_original_transaction_jamm_feeB\022\n\020" +
-      "_consumption_taxB\010\n\006_errorB\014\n\n_refund_id" +
-      "B\t\n\007_refundB\r\n\013_api_source\"\240\004\n\nRefundInf" +
-      "o\022\023\n\002id\030\001 \001(\tH\000R\002id\210\001\001\022,\n\017amount_refunde" +
-      "d\030\002 \001(\005H\001R\016amountRefunded\210\001\001\022F\n\035amount_r" +
-      "efunded_net_discounts\030\010 \001(\005H\002R\032amountRef" +
-      "undedNetDiscounts\210\001\001\022\036\n\010jamm_fee\030\003 \001(\005H\003" +
-      "R\007jammFee\210\001\001\022,\n\017consumption_tax\030\004 \001(\005H\004R" +
-      "\016consumptionTax\210\001\001\022J\n\037original_transacti" +
-      "on_fee_waived\030\005 \001(\010H\005R\034originalTransacti" +
-      "onFeeWaived\210\001\001\022(\n\005error\030\006 \001(\0132\r.api.v1.E" +
-      "rrorH\006R\005error\210\001\001\022&\n\014processed_at\030\007 \001(\tH\007" +
-      "R\013processedAt\210\001\001B\005\n\003_idB\022\n\020_amount_refun" +
-      "dedB \n\036_amount_refunded_net_discountsB\013\n" +
-      "\t_jamm_feeB\022\n\020_consumption_taxB\"\n _origi" +
-      "nal_transaction_fee_waivedB\010\n\006_errorB\017\n\r" +
-      "_processed_at\"\234\001\n\017ContractMessage\022\034\n\010cus" +
-      "tomer\030\001 \001(\tB\000R\010customer\022\037\n\ncreated_at\030\002 " +
-      "\001(\tB\000R\tcreatedAt\022#\n\014activated_at\030\003 \001(\tB\000" +
-      "R\013activatedAt\022%\n\rmerchant_name\030\004 \001(\tB\000R\014" +
-      "merchantName\"}\n\024RefundWebhookContent\0229\n\013" +
-      "transaction\030\001 \001(\0132\025.api.v1.ChargeMessage" +
-      "B\000R\013transaction\022*\n\006refund\030\002 \001(\0132\022.api.v1" +
-      ".RefundInfoR\006refund\"\222\001\n\022UserAccountMessa" +
-      "ge\022\034\n\010customer\030\001 \001(\tB\000R\010customer\022\026\n\005emai" +
-      "l\030\002 \001(\tB\000R\005email\022\037\n\ndeleted_at\030\003 \001(\tB\000R\t" +
-      "deletedAt\022%\n\rmerchant_name\030\004 \001(\tB\000R\014merc" +
-      "hantName\"j\n\005Error\022\024\n\004code\030\001 \001(\tB\000R\004code\022" +
-      "\032\n\007message\030\002 \001(\tB\000R\007message\022/\n\007details\030\003" +
-      " \003(\0132\023.api.v1.ErrorDetailB\000R\007details\"Q\n\013" +
-      "ErrorDetail\022\024\n\004type\030\001 \001(\tB\000R\004type\022\026\n\005val" +
-      "ue\030\002 \001(\tB\000R\005value\022\024\n\005debug\030\003 \001(\tR\005debug*" +
-      "\277\002\n\tEventType\022\032\n\026EVENT_TYPE_UNSPECIFIED\020" +
-      "\000\022\035\n\031EVENT_TYPE_CHARGE_CREATED\020\003\022\035\n\031EVEN" +
-      "T_TYPE_CHARGE_UPDATED\020\004\022\035\n\031EVENT_TYPE_CH" +
-      "ARGE_SUCCESS\020\005\022\032\n\026EVENT_TYPE_CHARGE_FAIL" +
-      "\020\006\022\037\n\033EVENT_TYPE_REFUND_SUCCEEDED\020\007\022\034\n\030E" +
-      "VENT_TYPE_REFUND_FAILED\020\010\022!\n\035EVENT_TYPE_" +
-      "CONTRACT_ACTIVATED\020\024\022#\n\037EVENT_TYPE_USER_" +
-      "ACCOUNT_DELETED\020\036\022\026\n\022EVENT_TYPE_TESTING\020" +
-      "c2\206\001\n\016WebhookService\0226\n\005Error\022\024.api.v1.E" +
-      "rrorRequest\032\025.api.v1.ErrorResponse\"\000\022<\n\007" +
-      "Message\022\026.api.v1.MessageRequest\032\027.api.v1" +
-      ".MessageResponse\"\000By\n\ncom.api.v1B\025Mercha" +
-      "ntWebhooksProtoP\001Z\033api/proto/gen/api/v1;" +
-      "api_v1\242\002\003AXX\252\002\006Api.V1\312\002\006Api\\V1\342\002\022Api\\V1\\" +
-      "GPBMetadata\352\002\007Api::V1b\006proto3"
+      "TATUS_REFUNDED\020\006\022\022\n\016STATUS_EXPIRED\020\010\"\205\001\n" +
+      "\tApiSource\022\032\n\026API_SOURCE_UNSPECIFIED\020\000\022\037" +
+      "\n\033API_SOURCE_OFF_SESSION_SYNC\020\001\022 \n\034API_S" +
+      "OURCE_OFF_SESSION_ASYNC\020\002\022\031\n\025API_SOURCE_" +
+      "ON_SESSION\020\003B\022\n\020_amount_refundedB\017\n\r_pro" +
+      "cessed_atB\013\n\t_jamm_feeB \n\036_original_tran" +
+      "saction_jamm_feeB\022\n\020_consumption_taxB\010\n\006" +
+      "_errorB\014\n\n_refund_idB\t\n\007_refundB\r\n\013_api_" +
+      "source\"\240\004\n\nRefundInfo\022\023\n\002id\030\001 \001(\tH\000R\002id\210" +
+      "\001\001\022,\n\017amount_refunded\030\002 \001(\005H\001R\016amountRef" +
+      "unded\210\001\001\022F\n\035amount_refunded_net_discount" +
+      "s\030\010 \001(\005H\002R\032amountRefundedNetDiscounts\210\001\001" +
+      "\022\036\n\010jamm_fee\030\003 \001(\005H\003R\007jammFee\210\001\001\022,\n\017cons" +
+      "umption_tax\030\004 \001(\005H\004R\016consumptionTax\210\001\001\022J" +
+      "\n\037original_transaction_fee_waived\030\005 \001(\010H" +
+      "\005R\034originalTransactionFeeWaived\210\001\001\022(\n\005er" +
+      "ror\030\006 \001(\0132\r.api.v1.ErrorH\006R\005error\210\001\001\022&\n\014" +
+      "processed_at\030\007 \001(\tH\007R\013processedAt\210\001\001B\005\n\003" +
+      "_idB\022\n\020_amount_refundedB \n\036_amount_refun" +
+      "ded_net_discountsB\013\n\t_jamm_feeB\022\n\020_consu" +
+      "mption_taxB\"\n _original_transaction_fee_" +
+      "waivedB\010\n\006_errorB\017\n\r_processed_at\"\234\001\n\017Co" +
+      "ntractMessage\022\034\n\010customer\030\001 \001(\tB\000R\010custo" +
+      "mer\022\037\n\ncreated_at\030\002 \001(\tB\000R\tcreatedAt\022#\n\014" +
+      "activated_at\030\003 \001(\tB\000R\013activatedAt\022%\n\rmer" +
+      "chant_name\030\004 \001(\tB\000R\014merchantName\"}\n\024Refu" +
+      "ndWebhookContent\0229\n\013transaction\030\001 \001(\0132\025." +
+      "api.v1.ChargeMessageB\000R\013transaction\022*\n\006r" +
+      "efund\030\002 \001(\0132\022.api.v1.RefundInfoR\006refund\"" +
+      "\222\001\n\022UserAccountMessage\022\034\n\010customer\030\001 \001(\t" +
+      "B\000R\010customer\022\026\n\005email\030\002 \001(\tB\000R\005email\022\037\n\n" +
+      "deleted_at\030\003 \001(\tB\000R\tdeletedAt\022%\n\rmerchan" +
+      "t_name\030\004 \001(\tB\000R\014merchantName\"j\n\005Error\022\024\n" +
+      "\004code\030\001 \001(\tB\000R\004code\022\032\n\007message\030\002 \001(\tB\000R\007" +
+      "message\022/\n\007details\030\003 \003(\0132\023.api.v1.ErrorD" +
+      "etailB\000R\007details\"Q\n\013ErrorDetail\022\024\n\004type\030" +
+      "\001 \001(\tB\000R\004type\022\026\n\005value\030\002 \001(\tB\000R\005value\022\024\n" +
+      "\005debug\030\003 \001(\tR\005debug*\336\002\n\tEventType\022\032\n\026EVE" +
+      "NT_TYPE_UNSPECIFIED\020\000\022\035\n\031EVENT_TYPE_CHAR" +
+      "GE_CREATED\020\003\022\035\n\031EVENT_TYPE_CHARGE_UPDATE" +
+      "D\020\004\022\035\n\031EVENT_TYPE_CHARGE_SUCCESS\020\005\022\032\n\026EV" +
+      "ENT_TYPE_CHARGE_FAIL\020\006\022\037\n\033EVENT_TYPE_REF" +
+      "UND_SUCCEEDED\020\007\022\034\n\030EVENT_TYPE_REFUND_FAI" +
+      "LED\020\010\022\035\n\031EVENT_TYPE_CHARGE_EXPIRED\020\t\022!\n\035" +
+      "EVENT_TYPE_CONTRACT_ACTIVATED\020\024\022#\n\037EVENT" +
+      "_TYPE_USER_ACCOUNT_DELETED\020\036\022\026\n\022EVENT_TY" +
+      "PE_TESTING\020c2\206\001\n\016WebhookService\0226\n\005Error" +
+      "\022\024.api.v1.ErrorRequest\032\025.api.v1.ErrorRes" +
+      "ponse\"\000\022<\n\007Message\022\026.api.v1.MessageReque" +
+      "st\032\027.api.v1.MessageResponse\"\000By\n\ncom.api" +
+      ".v1B\025MerchantWebhooksProtoP\001Z\033api/proto/" +
+      "gen/api/v1;api_v1\242\002\003AXX\252\002\006Api.V1\312\002\006Api\\V" +
+      "1\342\002\022Api\\V1\\GPBMetadata\352\002\007Api::V1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

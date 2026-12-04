@@ -47,6 +47,10 @@ public enum ChargeStatus
    * <code>CHARGE_STATUS_PENDING = 7;</code>
    */
   CHARGE_STATUS_PENDING(7),
+  /**
+   * <code>CHARGE_STATUS_EXPIRED = 8;</code>
+   */
+  CHARGE_STATUS_EXPIRED(8),
   UNRECOGNIZED(-1),
   ;
 
@@ -91,6 +95,10 @@ public enum ChargeStatus
    * <code>CHARGE_STATUS_PENDING = 7;</code>
    */
   public static final int CHARGE_STATUS_PENDING_VALUE = 7;
+  /**
+   * <code>CHARGE_STATUS_EXPIRED = 8;</code>
+   */
+  public static final int CHARGE_STATUS_EXPIRED_VALUE = 8;
 
 
   public final int getNumber() {
@@ -125,6 +133,7 @@ public enum ChargeStatus
       case 5: return CHARGE_STATUS_CANCELLED;
       case 6: return CHARGE_STATUS_REFUNDED;
       case 7: return CHARGE_STATUS_PENDING;
+      case 8: return CHARGE_STATUS_EXPIRED;
       default: return null;
     }
   }

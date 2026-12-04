@@ -87,6 +87,16 @@ public enum EventType
   EVENT_TYPE_REFUND_FAILED(8),
   /**
    * <pre>
+   * Fired when a payment link passes its deadline before the charge ran.
+   * Payload contains the charge details with status EXPIRED.
+   * The link can no longer be paid; create a new charge to collect payment.
+   * </pre>
+   *
+   * <code>EVENT_TYPE_CHARGE_EXPIRED = 9;</code>
+   */
+  EVENT_TYPE_CHARGE_EXPIRED(9),
+  /**
+   * <pre>
    * Fired when a contract is activated.
    * </pre>
    *
@@ -194,6 +204,16 @@ public enum EventType
   public static final int EVENT_TYPE_REFUND_FAILED_VALUE = 8;
   /**
    * <pre>
+   * Fired when a payment link passes its deadline before the charge ran.
+   * Payload contains the charge details with status EXPIRED.
+   * The link can no longer be paid; create a new charge to collect payment.
+   * </pre>
+   *
+   * <code>EVENT_TYPE_CHARGE_EXPIRED = 9;</code>
+   */
+  public static final int EVENT_TYPE_CHARGE_EXPIRED_VALUE = 9;
+  /**
+   * <pre>
    * Fired when a contract is activated.
    * </pre>
    *
@@ -252,6 +272,7 @@ public enum EventType
       case 6: return EVENT_TYPE_CHARGE_FAIL;
       case 7: return EVENT_TYPE_REFUND_SUCCEEDED;
       case 8: return EVENT_TYPE_REFUND_FAILED;
+      case 9: return EVENT_TYPE_CHARGE_EXPIRED;
       case 20: return EVENT_TYPE_CONTRACT_ACTIVATED;
       case 30: return EVENT_TYPE_USER_ACCOUNT_DELETED;
       case 99: return EVENT_TYPE_TESTING;
