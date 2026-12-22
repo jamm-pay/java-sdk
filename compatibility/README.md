@@ -104,15 +104,13 @@ whatever `make report` reports):
 
 | version        | flat charge (± `api_source`) | nested refund wrapper                                         |
 | -------------- | ---------------------------- | ------------------------------------------------------------- |
-| 1.1.3          | ✅ parses (unknown fields ignored) | ❌ `EVENT_TYPE_REFUND_SUCCEEDED` unknown (renamed in 1.2.0)   |
-| 1.2.0 – 1.4.1  | ✅ parses                     | ❌ wrapper not flattened → core fields empty (flatten landed in 1.5.0) |
-| 1.5.0 – 1.6.1  | ✅ parses                     | ✅ flattens `transaction`/`refund` onto the `ChargeMessage`   |
+| 1.5.0 – 3.1.0  | ✅ parses                     | ✅ flattens `transaction`/`refund` onto the `ChargeMessage`   |
 
-The actionable finding: **no published version before `1.5.0` handles the nested
-refund webhook wrapper.** Flat charges — even carrying `api_source` — parse on
-every version, because the Java SDK's charge parse has always used
-`ignoringUnknownFields()`. Because these versions are published and immutable,
-CI runs the report as an informational PR comment rather than a merge blocker.
+No published version before `1.5.0` handles the nested refund webhook wrapper
+(`1.1.3` does not know `EVENT_TYPE_REFUND_SUCCEEDED`; `1.2.0` – `1.4.1` leave the
+core fields empty). Those versions are deprecated and no longer pinned; see
+[Pinned versions](#pinned-versions). CI runs the report as an informational PR
+comment rather than a merge blocker.
 
 ## Running
 
@@ -137,13 +135,20 @@ make test \
 
 ## Pinned versions
 
-The latest 12 versions published to Maven Central (the installable source of
-truth): `1.1.3, 1.2.0, 1.2.1, 1.2.2, 1.3.0, 1.4.0, 1.4.1, 1.5.0, 1.5.1, 1.5.2,
-1.6.0, 1.6.1`.
+Every version published to Maven Central (the installable source of truth) from
+`1.1.3` on that still parses current webhooks: `1.5.0, 1.5.1, 1.5.2, 1.6.0, 1.6.1,
+2.0.0, 3.0.0, 3.1.0`.
+
+Deprecated, not pinned: `1.1.3, 1.2.0, 1.2.1, 1.2.2, 1.3.0, 1.4.0, 1.4.1` — they
+fail the shared suite (its webhook fixtures). No automated job runs them any more: the
+nightly matrix (`nightly.sdk.matrix.yml`) keeps only the two newest majors, which
+for Java are 2.x and 3.x. To check one by hand, scaffold it back for a local run
+(`make add VER=1.4.1 && make install && make test`) and delete the directory
+afterwards.
 
 To add a newly released version:
 
 ```sh
-make add VER=1.6.0           # scaffolds 1.6.0/ from templates/
+make add VER=3.2.0           # scaffolds 3.2.0/ from templates/
 make install && make test
 ```

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Generated from templates/pom.xml.tmpl — do not edit by hand.
-  Regenerate with `make add VER=1.2.0` from packages/sdk/java/compatibility.
+  Regenerate with `make add VER=2.0.0` from packages/sdk/java/compatibility.
 
-  Pins the published jamm-sdk@1.2.0 (resolved from Maven Central) and adds the shared
+  Pins the published jamm-sdk@2.0.0 (resolved from Maven Central) and adds the shared
   backward-compat suite (../shared/src/test/java) as a test source, so Maven compiles and runs the
   same assertions against this directory's pinned jar. Depending on jamm-sdk here (not in the
   shared suite) is what makes Maven resolve it to *this* directory's version.
@@ -16,7 +16,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <groupId>jp.jamm-pay.compat</groupId>
-  <artifactId>jamm-sdk-compat-1.2.0</artifactId>
+  <artifactId>jamm-sdk-compat-2.0.0</artifactId>
   <version>0.0.0</version>
   <packaging>jar</packaging>
 
@@ -24,7 +24,7 @@
     <maven.compiler.release>11</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <junit.version>5.10.1</junit.version>
-    <sdk.version>1.2.0</sdk.version>
+    <sdk.version>2.0.0</sdk.version>
   </properties>
 
   <dependencies>

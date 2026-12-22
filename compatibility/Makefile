@@ -10,7 +10,19 @@ SDK_ROOT := $(shell cd ../.. && pwd)
 WORKDIR  := /app/java/compatibility
 
 # Pinned version directories -- everything except shared/ and templates/.
-VERSIONS := $(filter-out shared/ templates/,$(wildcard */))
+# Version-ordered (0.1.0 0.9.0 0.10.0), not the glob's string order (0.1.0 0.10.0
+# 0.9.0), so reports read oldest to newest. POSIX sort flags only: `sort -V` is a GNU
+# extension that busybox lacks. The trailing slash is kept; -n reads the number before it.
+VERSIONS := $(shell printf '%s\n' $(filter-out shared/ templates/,$(wildcard */)) | sort -t. -k1,1n -k2,2n -k3,3n)
+
+# Belt and braces for the sort: an empty list would make the loops below a no-op
+# that still exits 0, i.e. a green run that tested nothing. Scoped to the goals that
+# need a version, so `make add` still works in a harness that has none yet.
+ifneq ($(filter install test report,$(MAKECMDGOALS)),)
+ifeq ($(strip $(VERSIONS)),)
+$(error no version directories found in $(CURDIR))
+endif
+endif
 
 # Run Maven in Docker, mounting the SDK tree and the ~/.m2 cache (faster repeat runs). Credentials
 # and ENV are forwarded so the live healthcheck can run when supplied; without them it is skipped.
