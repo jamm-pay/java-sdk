@@ -71,6 +71,26 @@ public final class MerchantWebhookEndpointsProto extends com.google.protobuf.Gen
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_api_v1_RollbackWebhookEndpointResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_api_v1_ListWebhookEndpointsRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_api_v1_ListWebhookEndpointsRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_api_v1_ListWebhookEndpointsResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_api_v1_ListWebhookEndpointsResponse_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_api_v1_DeleteWebhookEndpointRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_api_v1_DeleteWebhookEndpointRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_api_v1_DeleteWebhookEndpointResponse_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_api_v1_DeleteWebhookEndpointResponse_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -108,26 +128,38 @@ public final class MerchantWebhookEndpointsProto extends com.google.protobuf.Gen
       "i.v1.WebhookEndpointB\000R\010endpoint\" \n\036Roll" +
       "backWebhookEndpointRequest\"X\n\037RollbackWe" +
       "bhookEndpointResponse\0225\n\010endpoint\030\001 \001(\0132" +
-      "\027.api.v1.WebhookEndpointB\000R\010endpoint*\252\001\n" +
-      "\025WebhookEndpointStatus\022\'\n#WEBHOOK_ENDPOI" +
-      "NT_STATUS_UNSPECIFIED\020\000\022 \n\034WEBHOOK_ENDPO" +
-      "INT_STATUS_LIVE\020\001\022 \n\034WEBHOOK_ENDPOINT_ST" +
-      "ATUS_TEST\020\002\022$\n WEBHOOK_ENDPOINT_STATUS_D" +
-      "ISABLED\020\0032\273\003\n\026WebhookEndpointService\022f\n\025" +
-      "CreateWebhookEndpoint\022$.api.v1.CreateWeb" +
-      "hookEndpointRequest\032%.api.v1.CreateWebho" +
-      "okEndpointResponse\"\000\022i\n\026PromoteWebhookEn" +
-      "dpoint\022%.api.v1.PromoteWebhookEndpointRe" +
-      "quest\032&.api.v1.PromoteWebhookEndpointRes" +
-      "ponse\"\000\022l\n\027RollbackWebhookEndpoint\022&.api" +
-      ".v1.RollbackWebhookEndpointRequest\032\'.api" +
-      ".v1.RollbackWebhookEndpointResponse\"\000\022`\n" +
-      "\023TriggerWebhookEvent\022\".api.v1.TriggerWeb" +
-      "hookEventRequest\032#.api.v1.TriggerWebhook" +
-      "EventResponse\"\000B\201\001\n\ncom.api.v1B\035Merchant" +
-      "WebhookEndpointsProtoP\001Z\033api/proto/gen/a" +
-      "pi/v1;api_v1\242\002\003AXX\252\002\006Api.V1\312\002\006Api\\V1\342\002\022A" +
-      "pi\\V1\\GPBMetadata\352\002\007Api::V1b\006proto3"
+      "\027.api.v1.WebhookEndpointB\000R\010endpoint\"\035\n\033" +
+      "ListWebhookEndpointsRequest\"U\n\034ListWebho" +
+      "okEndpointsResponse\0225\n\tendpoints\030\001 \003(\0132\027" +
+      ".api.v1.WebhookEndpointR\tendpoints\"<\n\034De" +
+      "leteWebhookEndpointRequest\022\034\n\010endpoint\030\001" +
+      " \001(\tB\000R\010endpoint\"V\n\035DeleteWebhookEndpoin" +
+      "tResponse\0225\n\010endpoint\030\001 \001(\0132\027.api.v1.Web" +
+      "hookEndpointB\000R\010endpoint*\252\001\n\025WebhookEndp" +
+      "ointStatus\022\'\n#WEBHOOK_ENDPOINT_STATUS_UN" +
+      "SPECIFIED\020\000\022 \n\034WEBHOOK_ENDPOINT_STATUS_L" +
+      "IVE\020\001\022 \n\034WEBHOOK_ENDPOINT_STATUS_TEST\020\002\022" +
+      "$\n WEBHOOK_ENDPOINT_STATUS_DISABLED\020\0032\210\005" +
+      "\n\026WebhookEndpointService\022f\n\025CreateWebhoo" +
+      "kEndpoint\022$.api.v1.CreateWebhookEndpoint" +
+      "Request\032%.api.v1.CreateWebhookEndpointRe" +
+      "sponse\"\000\022i\n\026PromoteWebhookEndpoint\022%.api" +
+      ".v1.PromoteWebhookEndpointRequest\032&.api." +
+      "v1.PromoteWebhookEndpointResponse\"\000\022l\n\027R" +
+      "ollbackWebhookEndpoint\022&.api.v1.Rollback" +
+      "WebhookEndpointRequest\032\'.api.v1.Rollback" +
+      "WebhookEndpointResponse\"\000\022c\n\024ListWebhook" +
+      "Endpoints\022#.api.v1.ListWebhookEndpointsR" +
+      "equest\032$.api.v1.ListWebhookEndpointsResp" +
+      "onse\"\000\022f\n\025DeleteWebhookEndpoint\022$.api.v1" +
+      ".DeleteWebhookEndpointRequest\032%.api.v1.D" +
+      "eleteWebhookEndpointResponse\"\000\022`\n\023Trigge" +
+      "rWebhookEvent\022\".api.v1.TriggerWebhookEve" +
+      "ntRequest\032#.api.v1.TriggerWebhookEventRe" +
+      "sponse\"\000B\201\001\n\ncom.api.v1B\035MerchantWebhook" +
+      "EndpointsProtoP\001Z\033api/proto/gen/api/v1;a" +
+      "pi_v1\242\002\003AXX\252\002\006Api.V1\312\002\006Api\\V1\342\002\022Api\\V1\\G" +
+      "PBMetadata\352\002\007Api::V1b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -188,6 +220,30 @@ public final class MerchantWebhookEndpointsProto extends com.google.protobuf.Gen
     internal_static_api_v1_RollbackWebhookEndpointResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_api_v1_RollbackWebhookEndpointResponse_descriptor,
+        new java.lang.String[] { "Endpoint", });
+    internal_static_api_v1_ListWebhookEndpointsRequest_descriptor =
+      getDescriptor().getMessageType(9);
+    internal_static_api_v1_ListWebhookEndpointsRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_api_v1_ListWebhookEndpointsRequest_descriptor,
+        new java.lang.String[] { });
+    internal_static_api_v1_ListWebhookEndpointsResponse_descriptor =
+      getDescriptor().getMessageType(10);
+    internal_static_api_v1_ListWebhookEndpointsResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_api_v1_ListWebhookEndpointsResponse_descriptor,
+        new java.lang.String[] { "Endpoints", });
+    internal_static_api_v1_DeleteWebhookEndpointRequest_descriptor =
+      getDescriptor().getMessageType(11);
+    internal_static_api_v1_DeleteWebhookEndpointRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_api_v1_DeleteWebhookEndpointRequest_descriptor,
+        new java.lang.String[] { "Endpoint", });
+    internal_static_api_v1_DeleteWebhookEndpointResponse_descriptor =
+      getDescriptor().getMessageType(12);
+    internal_static_api_v1_DeleteWebhookEndpointResponse_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_api_v1_DeleteWebhookEndpointResponse_descriptor,
         new java.lang.String[] { "Endpoint", });
     descriptor.resolveAllFeaturesImmutable();
     com.api.v1.MerchantWebhooksProto.getDescriptor();
